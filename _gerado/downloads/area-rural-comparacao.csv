@@ -1,10 +1,10 @@
 numero,setor,situacao,total_oficial,total_osm,razao_pct,classe
 1,315550410000003,Rural,290,0,0.0,menos de 25%
-2,315550405000038,Rural,221,0,0.0,menos de 25%
+2,315550405000038,Rural,221,25,11.3,menos de 25%
 3,315550405000012,Rural,160,0,0.0,menos de 25%
 4,315550405000015,Rural,152,0,0.0,menos de 25%
 5,315550405000018,Rural,105,0,0.0,menos de 25%
-6,315550405000017,Rural,97,0,0.0,menos de 25%
+6,315550405000017,Rural,97,3,3.1,menos de 25%
 7,315550410000002,Rural,88,0,0.0,menos de 25%
 8,315550405000010,Rural,79,0,0.0,menos de 25%
 9,315550405000013,Rural,35,1,2.9,menos de 25%
