@@ -1,20 +1,47 @@
 situacao,numero,codigo_oficial,nome_oficial,objeto_osm,nome_osm,distancia_m,latitude,longitude,motivo_provavel
-so_oficial,1,16489,CONSULTORIO ODONTOLOGICO DRA NATALIA FERREIRA,,,,-19.1964658,-46.2382632,nada deste tema no OSM até 150 m: não mapeado
-so_oficial,2,16535,CONSULTORIO ODONTOLOGICO DRA ANA CLAUDIA,,,,-19.1951207,-46.2416375,"""Moderna Drogaria e Perfumaria"" no OSM a 97 m, com nome diferente (semelhança 0,32): conferir qual é o nome correto"
-so_oficial,3,16616,CONSULTORIO ODONTOLOGICO MICHELLE E GABRIELA,,,,-19.3712759,-46.1311626,nada deste tema no OSM até 150 m: não mapeado
-so_oficial,4,33758,CONSULTORIO ODONTOLOGICO MAYZA FERNANDES,,,,-19.1950409,-46.2408903,"""Moderna Drogaria e Perfumaria"" no OSM a 147 m, com nome diferente (semelhança 0,23): conferir qual é o nome correto"
+so_oficial,1,16489,CONSULTORIO ODONTOLOGICO,,,,-19.1964658,-46.2382632,nada deste tema no OSM até 150 m: não mapeado
+so_oficial,2,16535,CONSULTORIO ODONTOLOGICO,,,,-19.1951207,-46.2416375,"""Moderna Drogaria e Perfumaria"" no OSM a 97 m, com nome diferente (semelhança 0,26): conferir qual é o nome correto"
+so_oficial,3,16616,CONSULTORIO ODONTOLOGICO,,,,-19.3712759,-46.1311626,nada deste tema no OSM até 150 m: não mapeado
+so_oficial,4,33758,CONSULTORIO ODONTOLOGICO,,,,-19.1950409,-46.2408903,"""Moderna Drogaria e Perfumaria"" no OSM a 147 m, com nome diferente (semelhança 0,26): conferir qual é o nome correto"
 so_oficial,5,72567,CLINICA REABILITH,,,,-19.194135,-46.2458387,nada deste tema no OSM até 150 m: não mapeado
-so_oficial,6,752703,CONSULTORIO ODONTOLOGICO DR HELENO C M LEITE,,,,-19.193551,-46.244844,nada deste tema no OSM até 150 m: não mapeado
-so_oficial,7,756377,CLINICA DRA NADIR CRUZ,,,,-19.194837,-46.24167,"""Moderna Drogaria e Perfumaria"" no OSM a 127 m, com nome diferente (semelhança 0,35): conferir qual é o nome correto"
+so_oficial,6,752703,CONSULTORIO ODONTOLOGICO,,,,-19.193551,-46.244844,nada deste tema no OSM até 150 m: não mapeado
+so_oficial,7,756377,CLINICA,,,,-19.194837,-46.24167,"""Moderna Drogaria e Perfumaria"" no OSM a 127 m, com nome diferente (semelhança 0,17): conferir qual é o nome correto"
 so_oficial,8,765155,CENTRO DE SAUDE INTEGRADO,,,,-19.3680541,-46.126391,nada deste tema no OSM até 150 m: não mapeado
 so_oficial,9,982784,SECAO DE VIGILANCIA SANITARIA,,,,-19.19591,-46.243058,"""Moderna Drogaria e Perfumaria"" no OSM a 112 m, com nome diferente (semelhança 0,31): conferir qual é o nome correto"
 ambas,,2101165,UNIDADE BASICA DE SAUDE SAO FRANCISCO,way/1327559734,UBS São Francisco,4,-19.196334,-46.2350285,
 ambas,,2101173,UNIDADE BASICA DE SAUDE OLHOS D AGUA,way/1459902820,Unidade Básica de Saúde Olhos D´Água,9,-19.1894338,-46.2481928,
 so_oficial,10,2101181,LABORATORIO REGIONAL DE PROTESE DENTARIA DE RIO PARANAIBA,,,,-19.189603,-46.248369,nada deste tema no OSM até 150 m: não mapeado
+so_oficial,11,2184680,HOSPITAL MUN DONA MARIA CONCEICAO FANTINI VALERIO,,,,-19.192948,-46.247811,"objeto sem nome no OSM no mesmo lugar: provavelmente este, falta o nome"
+so_oficial,12,2797380,POSTO DE SAUDE PALMEIRAS,,,,-19.180602,-46.43421,nada deste tema no OSM até 150 m: não mapeado
+so_oficial,13,2927772,SECAO DE VIGILANCIA EPIDEMIOLOGICA,,,,-19.19591,-46.243058,"""Moderna Drogaria e Perfumaria"" no OSM a 112 m, com nome diferente (semelhança 0,41): conferir qual é o nome correto"
+so_oficial,14,2950839,LABORATORIO DA UFV CAMPUS RIO PARANAIBA,,,,-19.201102,-46.235117,nada deste tema no OSM até 150 m: não mapeado
+so_oficial,15,2953722,CONS ODONTOLOGICO,,,,-19.20037,-46.242549,nada deste tema no OSM até 150 m: não mapeado
+so_oficial,16,3778096,AMBULATORIO DE ATENCAO NUTRICIONAL UFV CRP,,,,-19.1969553,-46.2390245,nada deste tema no OSM até 150 m: não mapeado
+so_oficial,17,3888010,UNIDADE MOVEL USB 023,,,,-19.194,-46.247,"objeto sem nome no OSM a 125 m: provavelmente este, falta o nome"
+so_oficial,18,3971236,CLINICA ESPECIALIDADE DE RIO PARANAIBA,,,,-19.1925749,-46.2436438,nada deste tema no OSM até 150 m: não mapeado
+so_oficial,19,4117158,CONSULTORIO,,,,-19.1932566,-46.2461647,nada deste tema no OSM até 150 m: não mapeado
+so_oficial,20,4173252,UNILAB RIO PARANAIBA,,,,-19.1955,-46.2399,nada deste tema no OSM até 150 m: não mapeado
+so_oficial,21,4208285,CLINICA,,,,-19.1937605,-46.2457551,nada deste tema no OSM até 150 m: não mapeado
+so_oficial,22,4234758,CASA DE REPOUSO CONFRADE ANTONIO DO CARMO PIMENTA,,,,-19.190446,-46.238872,nada deste tema no OSM até 150 m: não mapeado
+so_oficial,23,5513251,CLINICA ODONTOLOGICA,,,,-19.1927492,-46.2447367,nada deste tema no OSM até 150 m: não mapeado
+so_oficial,24,6365655,UNIDADE BASICA DE SAUDE ABAETE DOS MENDES,,,,-19.1466921,-46.1289667,nada deste tema no OSM até 150 m: não mapeado
+so_oficial,25,6539327,SECRETARIA MUNICIPAL DE SAUDE DE RIO PARANAIBA,,,,-19.19591,-46.243058,"""Moderna Drogaria e Perfumaria"" no OSM a 112 m, com nome diferente (semelhança 0,35): conferir qual é o nome correto"
+so_oficial,26,6678149,LABCLINICA,,,,-19.193882,-46.2451243,nada deste tema no OSM até 150 m: não mapeado
+so_oficial,27,6793940,POSTO DE SAUDE OSVALDA CANDIDA OLIVEIRA,,,,-19.077548,-46.203739,nada deste tema no OSM até 150 m: não mapeado
+so_oficial,28,6919545,CONSULTORIO ODONTOLOGICO,,,,-19.199477,-46.236754,"""Entrefarma"" no OSM a 69 m, com nome diferente (semelhança 0,12): conferir qual é o nome correto"
+so_oficial,29,6920683,CONSULTORIO ODONTOLOGICO,,,,-19.195348,-46.243249,nada deste tema no OSM até 150 m: não mapeado
+so_oficial,30,6999441,CONSULTORIO ODONTOLOGICO,,,,-19.195624,-46.241927,"""Moderna Drogaria e Perfumaria"" no OSM a 37 m, com nome diferente (semelhança 0,26): conferir qual é o nome correto"
+so_oficial,31,7609353,ACADEMIA DA SAUDE DE RIO PARANAIBA,,,,-19.19634,-46.235307,nada deste tema no OSM até 150 m: não mapeado
+so_oficial,32,8149518,BIOVIDA EXAMES E VACINAS,,,,-19.195291,-46.240781,"""Moderna Drogaria e Perfumaria"" no OSM a 138 m, com nome diferente (semelhança 0,23): conferir qual é o nome correto"
+so_oficial,33,8641331,NUCLEO MUNICIPAL DE FISIOTERAPIA E REABILITACAO,,,,-19.194815,-46.242333,"""Moderna Drogaria e Perfumaria"" no OSM a 133 m, com nome diferente (semelhança 0,39): conferir qual é o nome correto"
+so_oficial,34,9180389,LABORATORIO CARLOS CHAGAS,,,,-19.1938997,-46.2436894,nada deste tema no OSM até 150 m: não mapeado
+so_oficial,35,9208399,FARMACIA DE TODOS DE RIO PARANAIBA,,,,-19.201607,-46.241809,nada deste tema no OSM até 150 m: não mapeado
+ambas,,9386823,UNIDADE BASICA DE SAUDE NOVO HORIZONTE,way/1329993778,Unidade Básica de Saúde Novo Horizonte,6,-19.20126,-46.241353,
+so_oficial,36,9405690,LABORE CONSULTORIA,,,,-19.196534,-46.238234,nada deste tema no OSM até 150 m: não mapeado
+so_oficial,37,9928618,UNIDADE BASICA DE SAUDE GUARDA DOS FERREIROS,,,,-19.381053,-46.1330187,coordenada oficial fora do município
 so_osm,,,,node/4929674979,Drogaria Manancial,,-19.1976633,-46.2404506,
 so_osm,,,,way/498972088,,,-19.1930048,-46.24793,
 so_osm,,,,way/502939944,Moderna Drogaria e Perfumaria,,-19.1960137,-46.2419303,
 so_osm,,,,way/1324663219,Entrefarma,,-19.1988622,-46.2363792,
 so_osm,,,,way/1329899070,Drogaria Sousa,,-19.2032174,-46.2456796,
-so_osm,,,,way/1329993778,Unidade Básica de Saúde Novo Horizonte,,-19.2013911,-46.241419,
 so_osm,,,,way/1354931127,Iupharma,,-19.2029668,-46.2436105,

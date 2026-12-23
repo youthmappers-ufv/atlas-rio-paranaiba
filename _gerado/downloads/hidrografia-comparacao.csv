@@ -1,0 +1,85 @@
+situacao,numero,logradouro_oficial,faces_km,nome_osm,pista
+so_oficial,1,Córrego Barreiro,6.08,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,2,Córrego Cachoeira,3.68,,"nome parecido no OSM: ""Ribeirão da Cachoeira"" (conferir a grafia)"
+ambas,,Córrego Caeté,5.02,Corrego Caeté,
+so_oficial,3,Córrego Capão Comprido,3.53,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,4,Córrego Cotiara,9.14,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+ambas,,Córrego Desbarrancado,2.49,Córrego Desbarrancado,
+ambas,,Córrego Facadas,2.85,Córrego Facadas,
+so_oficial,5,Córrego Goiabeira,12.04,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,6,Córrego Grande,3.92,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+ambas,,Córrego Grotão,3.01,Córrego Grotão,
+ambas,,Córrego Jabuticaba,8.34,Córrego Jabuticaba,
+so_oficial,7,Córrego Jacarandá,2.72,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+ambas,,Córrego João de Campos,4.48,Córrego João de Campos,
+so_oficial,8,Córrego Lagoa Santa,5.03,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+ambas,,Córrego Lambari,5.24,Córrego Lambari,
+ambas,,Córrego Lava-Pés,6.62,Córrego Lava-pés,
+so_oficial,9,Córrego Limeira,9.52,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+ambas,,Córrego Maria Antônia,3.1,Córrego Maria Antônia,
+so_oficial,10,Córrego Olho D'Água,2.48,,"nome parecido no OSM: ""Ribeirão Olhos d'água"" (conferir a grafia)"
+ambas,,Córrego Olhos D'Água,10.3,Córrego Olhos d'Água,
+ambas,,Córrego Olhos-D'Água,12.81,Córrego Olhos d'Água,
+ambas,,Córrego Onorato,2.71,Córrego Onorato,
+so_oficial,11,Córrego Pedro Geraldo,2.99,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+ambas,,Córrego Ponte Alta,5.79,Córrego Ponte Alta,
+so_oficial,12,Córrego Redemoinho,5.74,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,13,Córrego Salsa,10.01,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,14,Córrego Taboca,4.01,,"nome parecido no OSM: ""Córrego Tabocão"" (conferir a grafia)"
+ambas,,Córrego Tabocão,4.6,Córrego Tabocão,
+so_oficial,15,Córrego Tombadinho,3.23,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,16,Córrego Tombado,3.6,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,17,Córrego Vargem Grande,3.71,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,18,Córrego Vertente,25.51,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,19,Córrego Vitorino,2.59,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+ambas,,Córrego da Areia,11.48,Córrego da Areia,
+ambas,,Córrego da Baía,5.04,Córrego da Baía,
+so_oficial,20,Córrego da Fazenda,4.28,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+ambas,,Córrego da Forquilha,2.55,Córrego da Forquilha,
+so_oficial,21,Córrego da Mata,16.7,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,22,Córrego da Serrinha,4.09,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,23,Córrego da Taquara,3.2,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,24,Córrego da Vassoura,2.57,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,25,Córrego das Candeias,2.83,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,26,Córrego das Palmeiras,6.54,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,27,Córrego das Pedras,9.83,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,28,Córrego das Três Barras,5.04,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+ambas,,Córrego das Éguas,6.95,Córrego das Éguas,
+so_oficial,29,Córrego do Açude,2.8,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,30,Córrego do Balso,3.36,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,31,Córrego do Bananal,2.85,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,32,Córrego do Biscoito,12.23,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,33,Córrego do Cardoso,3.11,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,34,Córrego do Cascudo,3.71,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,35,Córrego do Cavalo,4.75,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,36,Córrego do Chorão,7.23,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,37,Córrego do Coqueiro,4.59,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,38,Córrego do Delfin,6.41,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,39,Córrego do Desembaraçado,4.7,,"nome parecido no OSM: ""Córrego do Desembaraço"" (conferir a grafia)"
+ambas,,Córrego do Glória,8.07,Córrego do Glória,
+so_oficial,40,Córrego do Juá,7.51,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,41,Córrego do Leandro,3.5,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,42,Córrego do Monjolo,2.88,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+ambas,,Córrego do Papagaio,6.75,Córrego do Papagaio,
+so_oficial,43,Córrego do Potreiro,10.71,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,44,Córrego do Quati,3.34,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,45,Córrego do Retiro,6.35,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,46,Córrego dos Arcos,7.57,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,47,Córrego dos Macacos,7.42,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+ambas,,Córrego dos Patos,15.54,Córrego dos Patos,
+ambas,,Córrego Água Grande,8.69,Córrego Água Grande,
+so_oficial,48,Córregos dos Lopes,2.59,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,49,Ribeirão Capim ou de Fora,4.9,,"nome parecido no OSM: ""Ribeirão do Capim ou de Fora"" (conferir a grafia)"
+ambas,,Ribeirão Olhos D'Água,24.49,Ribeirão Olhos d'água,
+ambas,,Ribeirão da Cachoeira ou Curtume,8.75,Ribeirão da Cachoeira,
+so_oficial,50,Ribeirão das Furnas,1.5,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+so_oficial,51,Ribeirão de Fora,7.27,,nenhum curso d'água com este nome no OSM: sem nome no mapa ou não mapeado
+ambas,,Ribeirão do Capim ou de Fora,12.91,Ribeirão do Capim ou de Fora,
+ambas,,Ribeirão dos Ferreiros,33.82,Ribeirão dos Ferreiros,
+ambas,,Rio Abaeté,13.16,Rio Abaeté,
+ambas,,Rio Paranaíba,38.42,Rio Paranaíba,
+ambas,,Rio São João,41.71,Rio São João,
+so_osm,,,,Córrego Pica-pau,
+so_osm,,,,Córrego do Desembaraço,
+so_osm,,,,Ribeirão do Capim,
+so_osm,,,,Riberião Olhos D´Água,

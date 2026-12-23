@@ -51,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-2bec29a9bacf2b598905820d71afb463.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-b9ff23ebed1c8db5b1a2097b36433c3b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-f9fb628543730c5e2b702a384068f677.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-b9ff23ebed1c8db5b1a2097b36433c3b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-0b92fcaae3a6662f19b5be898506b596.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-c66ab2cbb684820dae8e5e8ed8214e3e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-0b92fcaae3a6662f19b5be898506b596.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -88,7 +88,7 @@ ul.task-list li input[type="checkbox"] {
 <meta property="og:image" content="https://youthmappers-ufv.github.io/atlas-rio-paranaiba/_gerado/figuras/hidrografia-municipio.png">
 <meta property="og:site_name" content="Atlas Colaborativo de Rio Paranaíba">
 <meta property="og:image:alt" content="Mapa: Hidrografia: município">
-<meta property="og:image:height" content="1301">
+<meta property="og:image:height" content="1364">
 <meta property="og:image:width" content="1400">
 </head>
 
@@ -319,7 +319,7 @@ ul.task-list li input[type="checkbox"] {
      partes de _gerado/hidrografia/: mapa-municipio, mapa-sede, legenda, indicadores, lacunas, fonte.
      Guia: docs/pranchas.md do atlas-motor. -->
 <p>Rios, córregos, nascentes, represas e lagos do município. O comprimento com nome mostra quanto da rede de drenagem já está identificada.</p>
-<div class="atlas-mapa" data-tema="../_gerado/downloads/hidrografia.geojson" data-limite="../_gerado/downloads/limite.geojson" data-cor="#3A7BD5" data-forma="areas" data-titulo="Hidrografia" role="region" aria-label="Mapa interativo: Hidrografia"></div>
+<div class="atlas-mapa" data-tema="../_gerado/downloads/hidrografia.geojson" data-limite="../_gerado/downloads/limite.geojson" data-cor="#3A7BD5" data-forma="areas" data-titulo="Hidrografia" data-comparacao="../_gerado/downloads/hidrografia-comparacao.geojson" data-classes="[[&quot;Rio&quot;, &quot;#0D47A1&quot;, [&quot;waterway=river&quot;]], [&quot;Córrego ou ribeirão&quot;, &quot;#3A7BD5&quot;, [&quot;waterway=stream&quot;]], [&quot;Canal ou vala&quot;, &quot;#7B1FA2&quot;, [&quot;waterway=canal|ditch|drain&quot;]], [&quot;Barragem&quot;, &quot;#5D4037&quot;, [&quot;waterway=dam|weir&quot;]], [&quot;Nascente&quot;, &quot;#E3872D&quot;, [&quot;natural=spring&quot;]], [&quot;Represa, lago ou açude&quot;, &quot;#64B5F6&quot;, [&quot;natural=water&quot;, &quot;landuse=reservoir|basin&quot;]]]" role="region" aria-label="Mapa interativo: Hidrografia"></div>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../_gerado/figuras/hidrografia-municipio.png" class="img-fluid figure-img" style="width:100.0%" alt="Mapa: Hidrografia: município"></p>
@@ -352,11 +352,424 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Área mapeada</td>
-<td style="text-align: right;">131,6 ha (0,1% do município)</td>
+<td style="text-align: right;">107,8 ha (0,1% do município)</td>
 </tr>
 </tbody>
 </table>
-<p><em>Fonte: OpenStreetMap, dados de 12/11/2026 (© colaboradores do OpenStreetMap (ODbL)).</em></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Classe</th>
+<th style="text-align: right;">Objetos</th>
+<th style="text-align: right;">Extensão (km)</th>
+<th style="text-align: right;">Área (ha)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Rio</td>
+<td style="text-align: right;">26</td>
+<td style="text-align: right;">165,7</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Córrego ou ribeirão</td>
+<td style="text-align: right;">152</td>
+<td style="text-align: right;">267,5</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Barragem</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0,1</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nascente</td>
+<td style="text-align: right;">47</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Represa, lago ou açude</td>
+<td style="text-align: right;">75</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">107,8</td>
+</tr>
+</tbody>
+</table>
+<p><strong>O que falta mapear</strong></p>
+<ul>
+<li><strong>Conferir com a base oficial:</strong> 51 cursos d’água da base (IBGE) ainda sem correspondente no mapa.</li>
+</ul>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../_gerado/figuras/hidrografia-municipio-comparacao.png" class="img-fluid figure-img" style="width:100.0%" alt="Mapa: Hidrografia, OpenStreetMap e IBGE: município"></p>
+<figcaption>Hidrografia, OpenStreetMap e IBGE: município</figcaption>
+</figure>
+</div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Comparação com a base oficial</th>
+<th style="text-align: right;">Quantidade</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Cursos d’água com nome na base oficial (IBGE)</td>
+<td style="text-align: right;">80</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nomes de curso d’água no OpenStreetMap</td>
+<td style="text-align: right;">32</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nome nas duas fontes</td>
+<td style="text-align: right;">29</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nome só na base oficial (falta no mapa)</td>
+<td style="text-align: right;">51</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nome só no OpenStreetMap (falta na base ou a conferir)</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Cobertura do mapa</strong> (nas duas ÷ base oficial)</td>
+<td style="text-align: right;"><strong>36,2%</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Só na base oficial: cursos d’água cujo nome não está no mapa</strong> (51).</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 9%">
+<col style="width: 33%">
+<col style="width: 14%">
+<col style="width: 42%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Nº</th>
+<th style="text-align: left;">Curso d’água</th>
+<th style="text-align: right;">Extensão (km)</th>
+<th style="text-align: left;">Pista</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">Córrego Barreiro</td>
+<td style="text-align: right;">6,08</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">Córrego Cachoeira</td>
+<td style="text-align: right;">3,68</td>
+<td style="text-align: left;">nome parecido no OSM: “Ribeirão da Cachoeira” (conferir a grafia)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">Córrego Capão Comprido</td>
+<td style="text-align: right;">3,53</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">Córrego Cotiara</td>
+<td style="text-align: right;">9,14</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">5</td>
+<td style="text-align: left;">Córrego Goiabeira</td>
+<td style="text-align: right;">12,04</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">6</td>
+<td style="text-align: left;">Córrego Grande</td>
+<td style="text-align: right;">3,92</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">7</td>
+<td style="text-align: left;">Córrego Jacarandá</td>
+<td style="text-align: right;">2,72</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">8</td>
+<td style="text-align: left;">Córrego Lagoa Santa</td>
+<td style="text-align: right;">5,03</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">9</td>
+<td style="text-align: left;">Córrego Limeira</td>
+<td style="text-align: right;">9,52</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">10</td>
+<td style="text-align: left;">Córrego Olho D’Água</td>
+<td style="text-align: right;">2,48</td>
+<td style="text-align: left;">nome parecido no OSM: “Ribeirão Olhos d’água” (conferir a grafia)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">11</td>
+<td style="text-align: left;">Córrego Pedro Geraldo</td>
+<td style="text-align: right;">2,99</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">12</td>
+<td style="text-align: left;">Córrego Redemoinho</td>
+<td style="text-align: right;">5,74</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">13</td>
+<td style="text-align: left;">Córrego Salsa</td>
+<td style="text-align: right;">10,01</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">14</td>
+<td style="text-align: left;">Córrego Taboca</td>
+<td style="text-align: right;">4,01</td>
+<td style="text-align: left;">nome parecido no OSM: “Córrego Tabocão” (conferir a grafia)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">15</td>
+<td style="text-align: left;">Córrego Tombadinho</td>
+<td style="text-align: right;">3,23</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">16</td>
+<td style="text-align: left;">Córrego Tombado</td>
+<td style="text-align: right;">3,60</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">17</td>
+<td style="text-align: left;">Córrego Vargem Grande</td>
+<td style="text-align: right;">3,71</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">18</td>
+<td style="text-align: left;">Córrego Vertente</td>
+<td style="text-align: right;">25,51</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">19</td>
+<td style="text-align: left;">Córrego Vitorino</td>
+<td style="text-align: right;">2,59</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">20</td>
+<td style="text-align: left;">Córrego da Fazenda</td>
+<td style="text-align: right;">4,28</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">21</td>
+<td style="text-align: left;">Córrego da Mata</td>
+<td style="text-align: right;">16,70</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">22</td>
+<td style="text-align: left;">Córrego da Serrinha</td>
+<td style="text-align: right;">4,09</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">23</td>
+<td style="text-align: left;">Córrego da Taquara</td>
+<td style="text-align: right;">3,20</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">24</td>
+<td style="text-align: left;">Córrego da Vassoura</td>
+<td style="text-align: right;">2,57</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">25</td>
+<td style="text-align: left;">Córrego das Candeias</td>
+<td style="text-align: right;">2,83</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">26</td>
+<td style="text-align: left;">Córrego das Palmeiras</td>
+<td style="text-align: right;">6,54</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">27</td>
+<td style="text-align: left;">Córrego das Pedras</td>
+<td style="text-align: right;">9,83</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">28</td>
+<td style="text-align: left;">Córrego das Três Barras</td>
+<td style="text-align: right;">5,04</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">29</td>
+<td style="text-align: left;">Córrego do Açude</td>
+<td style="text-align: right;">2,80</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">30</td>
+<td style="text-align: left;">Córrego do Balso</td>
+<td style="text-align: right;">3,36</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">31</td>
+<td style="text-align: left;">Córrego do Bananal</td>
+<td style="text-align: right;">2,85</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">32</td>
+<td style="text-align: left;">Córrego do Biscoito</td>
+<td style="text-align: right;">12,23</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">33</td>
+<td style="text-align: left;">Córrego do Cardoso</td>
+<td style="text-align: right;">3,11</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">34</td>
+<td style="text-align: left;">Córrego do Cascudo</td>
+<td style="text-align: right;">3,71</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">35</td>
+<td style="text-align: left;">Córrego do Cavalo</td>
+<td style="text-align: right;">4,75</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">36</td>
+<td style="text-align: left;">Córrego do Chorão</td>
+<td style="text-align: right;">7,23</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">37</td>
+<td style="text-align: left;">Córrego do Coqueiro</td>
+<td style="text-align: right;">4,59</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">38</td>
+<td style="text-align: left;">Córrego do Delfin</td>
+<td style="text-align: right;">6,41</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">39</td>
+<td style="text-align: left;">Córrego do Desembaraçado</td>
+<td style="text-align: right;">4,70</td>
+<td style="text-align: left;">nome parecido no OSM: “Córrego do Desembaraço” (conferir a grafia)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">40</td>
+<td style="text-align: left;">Córrego do Juá</td>
+<td style="text-align: right;">7,51</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">41</td>
+<td style="text-align: left;">Córrego do Leandro</td>
+<td style="text-align: right;">3,50</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">42</td>
+<td style="text-align: left;">Córrego do Monjolo</td>
+<td style="text-align: right;">2,88</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">43</td>
+<td style="text-align: left;">Córrego do Potreiro</td>
+<td style="text-align: right;">10,71</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">44</td>
+<td style="text-align: left;">Córrego do Quati</td>
+<td style="text-align: right;">3,34</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">45</td>
+<td style="text-align: left;">Córrego do Retiro</td>
+<td style="text-align: right;">6,35</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">46</td>
+<td style="text-align: left;">Córrego dos Arcos</td>
+<td style="text-align: right;">7,57</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">47</td>
+<td style="text-align: left;">Córrego dos Macacos</td>
+<td style="text-align: right;">7,42</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">48</td>
+<td style="text-align: left;">Córregos dos Lopes</td>
+<td style="text-align: right;">2,59</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">49</td>
+<td style="text-align: left;">Ribeirão Capim ou de Fora</td>
+<td style="text-align: right;">4,90</td>
+<td style="text-align: left;">nome parecido no OSM: “Ribeirão do Capim ou de Fora” (conferir a grafia)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">50</td>
+<td style="text-align: left;">Ribeirão das Furnas</td>
+<td style="text-align: right;">1,50</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">51</td>
+<td style="text-align: left;">Ribeirão de Fora</td>
+<td style="text-align: right;">7,27</td>
+<td style="text-align: left;">nenhum curso d’água com este nome no OSM: sem nome no mapa ou não mapeado</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Só no OpenStreetMap: nomes de curso d’água sem igual na base oficial</strong> (4). Podem ser córregos que a base não traz, ou grafias diferentes: conferir.</p>
+<p>Córrego Pica-pau; Córrego do Desembaraço; Ribeirão do Capim; Riberião Olhos D´Água.</p>
+<p><em>Fontes: OpenStreetMap, dados de 02/12/2026 (© colaboradores do OpenStreetMap (ODbL)); IBGE, Base Cartográfica Contínua do Brasil 1:250.000 (BC250, 2025), acesso em 23/12/2026.</em></p>
 
 
 
@@ -456,10 +869,15 @@ ul.task-list li input[type="checkbox"] {
 
   // ---------------------------------------------------------------- Classes de cor (temas.toml: [[tema.classe]])
   // classes: [[rótulo, cor, ["chave=valor|valor", ...]], ...]; vale a primeira cuja regra casa.
+  // "!chave" casa quando a etiqueta falta (a mesma regra de comum.py, casa_regras).
   function classeDe(classes, tags) {
     for (var i = 0; i < (classes || []).length; i++) {
       var regras = classes[i][2];
       for (var j = 0; j < regras.length; j++) {
+        if (regras[j].charAt(0) === "!") {
+          if (!(regras[j].slice(1) in tags)) return classes[i];
+          continue;
+        }
         var p = regras[j].indexOf("="), chave = p < 0 ? regras[j] : regras[j].slice(0, p);
         if (!(chave in tags)) continue;
         if (p < 0 || new RegExp("^(?:" + regras[j].slice(p + 1) + ")$").test(tags[chave])) return classes[i];
@@ -475,9 +893,11 @@ ul.task-list li input[type="checkbox"] {
     return s;
   }
 
-  function listaDeClasses(classes, cor) {
-    var ul = el("div", "atlas-classes");
-    classes.concat([["Outros usos", cor]]).forEach(function (c) {
+  // Legenda só com as classes que aparecem em g; o que não casa com nenhuma fica na cor do tema.
+  function listaDeClasses(g, cfg) {
+    var ul = el("div", "atlas-classes"), usadas = {};
+    g.features.forEach(function (f) { var c = classeDe(cfg.classes, f.properties.tags || {}); usadas[c ? c[0] : "Outros"] = true; });
+    cfg.classes.concat([["Outros", cfg.cor]]).filter(function (c) { return usadas[c[0]]; }).forEach(function (c) {
       var li = el("div");
       li.appendChild(amostra(c[1]));
       li.appendChild(document.createTextNode(c[0]));
@@ -493,15 +913,16 @@ ul.task-list li input[type="checkbox"] {
     return L.geoJSON(g, {
       style: function (f) {
         if (f.geometry.type === "Point") return {};            // o ponto já vem pronto de pointToLayer
-        var t = f.properties.tags || {}, agua = t.waterway || t.natural === "water" || t.natural === "wetland";
-        var area = f.geometry.type.indexOf("Polygon") >= 0, classe = area && !agua ? classeDe(cfg.classes, t) : null;
+        var t = f.properties.tags || {}, classe = classeDe(cfg.classes, t);      // a classe vale mais que a cor da água
+        var agua = !classe && (t.waterway || t.natural === "water" || t.natural === "wetland");
+        var area = f.geometry.type.indexOf("Polygon") >= 0;
         return {color: agua ? AGUA : classe ? classe[1] : cfg.cor, weight: cfg.forma === "pontos" ? 1 : 2,
                 fillOpacity: classe ? 0.6 : 0.35, pane: area ? pane.areas || "overlayPane" : pane.linhas || "overlayPane"};
       },
       pointToLayer: function (f, ll) {
-        var comNome = (f.properties.tags || {}).name;
-        return L.circleMarker(ll, {radius: 6, color: comNome ? "#fff" : cfg.cor, weight: comNome ? 1 : 2,
-                                   fillColor: comNome ? cfg.cor : "#fff", fillOpacity: 1, pane: pane.pontos || "markerPane"});
+        var t = f.properties.tags || {}, comNome = t.name, classe = classeDe(cfg.classes, t), cor = classe ? classe[1] : cfg.cor;
+        return L.circleMarker(ll, {radius: g.features.length > 300 ? 4 : 6, color: comNome ? "#fff" : cor, weight: comNome ? 1 : 2,
+                                   fillColor: comNome ? cor : "#fff", fillOpacity: 1, pane: pane.pontos || "markerPane"});
       },
       onEachFeature: function (f, camada) { camada.bindPopup(function () { return fichaOsm(f, cfg); }); }
     });
@@ -593,7 +1014,7 @@ ul.task-list li input[type="checkbox"] {
         var legenda = L.control({position: "bottomleft"});
         legenda.onAdd = function () {
           var div = el("div", "atlas-painel atlas-legenda");
-          div.appendChild(listaDeClasses(cfg.classes, cfg.cor));
+          div.appendChild(listaDeClasses(g, cfg));
           return div;
         };
         legenda.addTo(mapa);
@@ -682,11 +1103,18 @@ ul.task-list li input[type="checkbox"] {
           var cfg = {cor: t.cor, forma: t.forma, titulo: t.titulo, classes: t.classes || [], prancha: t.prancha, pane: pane};
           var bloco = el("div", "atlas-tema");
           lista.appendChild(bloco);
-          var classes = cfg.classes.length ? listaDeClasses(cfg.classes, cfg.cor) : null;
+          var classes = null;                        // a legenda das classes nasce com os dados
           var marcar = linha(bloco, "", t.numero + ". " + t.titulo, t.cor, t.tamanho ? " (" + t.tamanho + ")" : "",
-                             function () { return ler(t.arquivo).then(function (g) { return camadaDoTema(g, cfg); }); },
+                             function () {
+                               return ler(t.arquivo).then(function (g) {
+                                 if (cfg.classes.length) {
+                                   classes = listaDeClasses(g, cfg);
+                                   bloco.insertBefore(classes, bloco.children[1] || null);
+                                 }
+                                 return camadaDoTema(g, cfg);
+                               });
+                             },
                              function (ligada) { if (classes) classes.classList.toggle("atlas-fechado", !ligada); });
-          if (classes) { classes.classList.add("atlas-fechado"); bloco.appendChild(classes); }
           if (t.comparacao) {
             linha(bloco, "atlas-sub", t.comparacao.rotulo, FALTA, "", function () {
               return ler(t.comparacao.arquivo).then(function (g) {

@@ -1,0 +1,5 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-46.2480104,-19.1897378]},"properties":{"fonte":"oficial","situacao":"so_oficial","n":1,"codigo":"31555015533","nome":"CRAS Recanto das Familias","osm":"","motivo":"nada deste tema no OSM até 150 m: não mapeado"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-46.2389767,-19.1905433]},"properties":{"fonte":"oficial","situacao":"so_oficial","n":2,"codigo":"3155503302899","nome":"UNIDADE DE ACOLHIMENTO CASA DE REPOUSO CONFRADE ANTONIO DO CARMO PIMENTA","osm":"","motivo":"\"Casa de Repouso São Vicente\" no OSM no mesmo lugar, com nome diferente (semelhança 0,47): conferir qual é o nome correto"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-46.2389328,-19.1905139]},"properties":{"fonte":"osm","situacao":"so_osm","n":null,"codigo":"","nome":"Casa de Repouso São Vicente","osm":"way/1325275388","motivo":""}}
+]}

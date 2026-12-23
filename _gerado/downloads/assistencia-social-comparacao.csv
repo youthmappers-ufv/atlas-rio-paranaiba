@@ -1,0 +1,4 @@
+situacao,numero,codigo_oficial,nome_oficial,objeto_osm,nome_osm,distancia_m,latitude,longitude,motivo_provavel
+so_oficial,1,31555015533,CRAS Recanto das Familias,,,,-19.1897378,-46.2480104,nada deste tema no OSM até 150 m: não mapeado
+so_oficial,2,3155503302899,UNIDADE DE ACOLHIMENTO CASA DE REPOUSO CONFRADE ANTONIO DO CARMO PIMENTA,,,,-19.1905433,-46.2389767,"""Casa de Repouso São Vicente"" no OSM no mesmo lugar, com nome diferente (semelhança 0,47): conferir qual é o nome correto"
+so_osm,,,,way/1325275388,Casa de Repouso São Vicente,,-19.1905139,-46.2389328,

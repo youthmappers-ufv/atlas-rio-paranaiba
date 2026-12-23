@@ -51,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-2bec29a9bacf2b598905820d71afb463.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-b9ff23ebed1c8db5b1a2097b36433c3b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-f9fb628543730c5e2b702a384068f677.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-b9ff23ebed1c8db5b1a2097b36433c3b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-0b92fcaae3a6662f19b5be898506b596.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-c66ab2cbb684820dae8e5e8ed8214e3e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-0b92fcaae3a6662f19b5be898506b596.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -88,7 +88,7 @@ ul.task-list li input[type="checkbox"] {
 <meta property="og:image" content="https://youthmappers-ufv.github.io/atlas-rio-paranaiba/_gerado/figuras/logradouros-sede.png">
 <meta property="og:site_name" content="Atlas Colaborativo de Rio Paranaíba">
 <meta property="og:image:alt" content="Mapa: Logradouros e endereços: sede do município">
-<meta property="og:image:height" content="1327">
+<meta property="og:image:height" content="1363">
 <meta property="og:image:width" content="1400">
 </head>
 
@@ -319,7 +319,7 @@ ul.task-list li input[type="checkbox"] {
      partes de _gerado/logradouros/: mapa-municipio, mapa-sede, legenda, indicadores, lacunas, fonte.
      Guia: docs/pranchas.md do atlas-motor. -->
 <p>Ruas e avenidas da sede e os endereços com numeração predial. Rua sem nome no mapa não aparece em busca nem em rota. A comparação com a Base de Faces de Logradouros do IBGE aponta os nomes oficiais que ainda não estão no mapa.</p>
-<div class="atlas-mapa" data-tema="../_gerado/downloads/logradouros.geojson" data-limite="../_gerado/downloads/limite.geojson" data-cor="#303030" data-forma="linhas" data-titulo="Logradouros e endereços" data-comparacao="../_gerado/downloads/logradouros-comparacao.geojson" role="region" aria-label="Mapa interativo: Logradouros e endereços"></div>
+<div class="atlas-mapa" data-tema="../_gerado/downloads/logradouros.geojson" data-limite="../_gerado/downloads/limite.geojson" data-cor="#303030" data-forma="linhas" data-titulo="Logradouros e endereços" data-comparacao="../_gerado/downloads/logradouros-comparacao.geojson" data-classes="[[&quot;Endereço com número&quot;, &quot;#E3872D&quot;, [&quot;addr:housenumber&quot;]], [&quot;Via sem nome&quot;, &quot;#C62828&quot;, [&quot;!name&quot;]], [&quot;Via com nome&quot;, &quot;#303030&quot;, [&quot;highway&quot;]]]" role="region" aria-label="Mapa interativo: Logradouros e endereços"></div>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../_gerado/figuras/logradouros-sede.png" class="img-fluid figure-img" style="width:100.0%" alt="Mapa: Logradouros e endereços: sede do município"></p>
@@ -336,22 +336,52 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">Objetos no OpenStreetMap</td>
-<td style="text-align: right;">1502</td>
+<td style="text-align: right;">1514</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Com nome</td>
-<td style="text-align: right;">502 (33,4%)</td>
+<td style="text-align: right;">503 (33,2%)</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Comprimento de vias (dentro do município)</td>
-<td style="text-align: right;">1.087,4 km</td>
+<td style="text-align: left;">Comprimento das linhas (dentro do município)</td>
+<td style="text-align: right;">1.089,5 km</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Com tipo de pavimento informado</td>
-<td style="text-align: right;">707,0 km (65%)</td>
+<td style="text-align: left;">Comprimento com nome</td>
+<td style="text-align: right;">111,8 km (10,3%)</td>
 </tr>
 </tbody>
 </table>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Classe</th>
+<th style="text-align: right;">Objetos</th>
+<th style="text-align: right;">Extensão (km)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Endereço com número</td>
+<td style="text-align: right;">115</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Via sem nome</td>
+<td style="text-align: right;">909</td>
+<td style="text-align: right;">977,7</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Via com nome</td>
+<td style="text-align: right;">490</td>
+<td style="text-align: right;">111,8</td>
+</tr>
+</tbody>
+</table>
+<p><strong>O que falta mapear</strong></p>
+<ul>
+<li><strong>Conferir com a base oficial:</strong> 55 logradouros da base (IBGE) ainda sem correspondente no mapa.</li>
+</ul>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../_gerado/figuras/logradouros-sede-comparacao.png" class="img-fluid figure-img" style="width:100.0%" alt="Mapa: Logradouros e endereços, OpenStreetMap e IBGE: sede do município"></p>
@@ -741,9 +771,9 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p><strong>Só no OpenStreetMap: nomes de via sem logradouro igual na base oficial</strong> (93). Podem ser vias rurais ou novas, ou grafias diferentes: conferir.</p>
+<p><strong>Só no OpenStreetMap: nomes de via sem igual na base oficial</strong> (93). Podem ser vias rurais ou novas, ou grafias diferentes: conferir.</p>
 <p>Alameda das Acácias; Alameda das Quaresmeiras; Alameda dos Buritis; Alameda dos Ipês; Anel Rodoviário; Avenida Adolfo Francisco Gomes; Avenida Hermenegildo José Oliveira; Avenida José Lourenço da Silva; Avenida Maria Marta Borges; Avenida Prefeito José Mendes da Rocha; Avenida Rio Paranaíba; Avenida Trajano José Silva; Avenida Vereador João Antônio Sobrinho; Avenida W; Avenida das Palmeiras; Avenida dos Cafeicultures; Avenida dos Jacarandás; Estrada Paiol; Estrada Paraíso; Praça Hilarino Alves da Rocha; Praça José Anselmo Santana; Praça do Cristo; Rotatória Prefeito Jaime Silva; Rua Agenário Silva; Rua Alvino Alazar de Macedo; Rua Antônio Caetano Vieira; Rua Aristides José da Silva; Rua Arliwan Maciel; Rua Ataliba Silvério da Silva; Rua Augusto Antônio de Carvalho; Rua Avelino Rodrigues de Sousa; Rua B; Rua BelchiorAlexandre da Silva; Rua Carlos José Cândido; Rua Catés; Rua Cecília Amélia Resende; Rua Cristalino José da Silva; Rua Cândido Leandro de Resende; Rua Dominiciano J. Resende; Rua Dona Albina Donancia de Mello. … e mais 53.</p>
-<p><em>Fontes: OpenStreetMap, dados de 12/11/2026 (© colaboradores do OpenStreetMap (ODbL)); IBGE, Base de Faces de Logradouros do Censo Demográfico 2022, acesso em 12/11/2026.</em></p>
+<p><em>Fontes: OpenStreetMap, dados de 02/12/2026 (© colaboradores do OpenStreetMap (ODbL)); IBGE, Base de Faces de Logradouros do Censo Demográfico 2022, acesso em 23/12/2026.</em></p>
 
 
 
@@ -843,10 +873,15 @@ ul.task-list li input[type="checkbox"] {
 
   // ---------------------------------------------------------------- Classes de cor (temas.toml: [[tema.classe]])
   // classes: [[rótulo, cor, ["chave=valor|valor", ...]], ...]; vale a primeira cuja regra casa.
+  // "!chave" casa quando a etiqueta falta (a mesma regra de comum.py, casa_regras).
   function classeDe(classes, tags) {
     for (var i = 0; i < (classes || []).length; i++) {
       var regras = classes[i][2];
       for (var j = 0; j < regras.length; j++) {
+        if (regras[j].charAt(0) === "!") {
+          if (!(regras[j].slice(1) in tags)) return classes[i];
+          continue;
+        }
         var p = regras[j].indexOf("="), chave = p < 0 ? regras[j] : regras[j].slice(0, p);
         if (!(chave in tags)) continue;
         if (p < 0 || new RegExp("^(?:" + regras[j].slice(p + 1) + ")$").test(tags[chave])) return classes[i];
@@ -862,9 +897,11 @@ ul.task-list li input[type="checkbox"] {
     return s;
   }
 
-  function listaDeClasses(classes, cor) {
-    var ul = el("div", "atlas-classes");
-    classes.concat([["Outros usos", cor]]).forEach(function (c) {
+  // Legenda só com as classes que aparecem em g; o que não casa com nenhuma fica na cor do tema.
+  function listaDeClasses(g, cfg) {
+    var ul = el("div", "atlas-classes"), usadas = {};
+    g.features.forEach(function (f) { var c = classeDe(cfg.classes, f.properties.tags || {}); usadas[c ? c[0] : "Outros"] = true; });
+    cfg.classes.concat([["Outros", cfg.cor]]).filter(function (c) { return usadas[c[0]]; }).forEach(function (c) {
       var li = el("div");
       li.appendChild(amostra(c[1]));
       li.appendChild(document.createTextNode(c[0]));
@@ -880,15 +917,16 @@ ul.task-list li input[type="checkbox"] {
     return L.geoJSON(g, {
       style: function (f) {
         if (f.geometry.type === "Point") return {};            // o ponto já vem pronto de pointToLayer
-        var t = f.properties.tags || {}, agua = t.waterway || t.natural === "water" || t.natural === "wetland";
-        var area = f.geometry.type.indexOf("Polygon") >= 0, classe = area && !agua ? classeDe(cfg.classes, t) : null;
+        var t = f.properties.tags || {}, classe = classeDe(cfg.classes, t);      // a classe vale mais que a cor da água
+        var agua = !classe && (t.waterway || t.natural === "water" || t.natural === "wetland");
+        var area = f.geometry.type.indexOf("Polygon") >= 0;
         return {color: agua ? AGUA : classe ? classe[1] : cfg.cor, weight: cfg.forma === "pontos" ? 1 : 2,
                 fillOpacity: classe ? 0.6 : 0.35, pane: area ? pane.areas || "overlayPane" : pane.linhas || "overlayPane"};
       },
       pointToLayer: function (f, ll) {
-        var comNome = (f.properties.tags || {}).name;
-        return L.circleMarker(ll, {radius: 6, color: comNome ? "#fff" : cfg.cor, weight: comNome ? 1 : 2,
-                                   fillColor: comNome ? cfg.cor : "#fff", fillOpacity: 1, pane: pane.pontos || "markerPane"});
+        var t = f.properties.tags || {}, comNome = t.name, classe = classeDe(cfg.classes, t), cor = classe ? classe[1] : cfg.cor;
+        return L.circleMarker(ll, {radius: g.features.length > 300 ? 4 : 6, color: comNome ? "#fff" : cor, weight: comNome ? 1 : 2,
+                                   fillColor: comNome ? cor : "#fff", fillOpacity: 1, pane: pane.pontos || "markerPane"});
       },
       onEachFeature: function (f, camada) { camada.bindPopup(function () { return fichaOsm(f, cfg); }); }
     });
@@ -980,7 +1018,7 @@ ul.task-list li input[type="checkbox"] {
         var legenda = L.control({position: "bottomleft"});
         legenda.onAdd = function () {
           var div = el("div", "atlas-painel atlas-legenda");
-          div.appendChild(listaDeClasses(cfg.classes, cfg.cor));
+          div.appendChild(listaDeClasses(g, cfg));
           return div;
         };
         legenda.addTo(mapa);
@@ -1069,11 +1107,18 @@ ul.task-list li input[type="checkbox"] {
           var cfg = {cor: t.cor, forma: t.forma, titulo: t.titulo, classes: t.classes || [], prancha: t.prancha, pane: pane};
           var bloco = el("div", "atlas-tema");
           lista.appendChild(bloco);
-          var classes = cfg.classes.length ? listaDeClasses(cfg.classes, cfg.cor) : null;
+          var classes = null;                        // a legenda das classes nasce com os dados
           var marcar = linha(bloco, "", t.numero + ". " + t.titulo, t.cor, t.tamanho ? " (" + t.tamanho + ")" : "",
-                             function () { return ler(t.arquivo).then(function (g) { return camadaDoTema(g, cfg); }); },
+                             function () {
+                               return ler(t.arquivo).then(function (g) {
+                                 if (cfg.classes.length) {
+                                   classes = listaDeClasses(g, cfg);
+                                   bloco.insertBefore(classes, bloco.children[1] || null);
+                                 }
+                                 return camadaDoTema(g, cfg);
+                               });
+                             },
                              function (ligada) { if (classes) classes.classList.toggle("atlas-fechado", !ligada); });
-          if (classes) { classes.classList.add("atlas-fechado"); bloco.appendChild(classes); }
           if (t.comparacao) {
             linha(bloco, "atlas-sub", t.comparacao.rotulo, FALTA, "", function () {
               return ler(t.comparacao.arquivo).then(function (g) {

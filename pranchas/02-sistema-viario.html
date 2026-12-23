@@ -51,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-2bec29a9bacf2b598905820d71afb463.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-b9ff23ebed1c8db5b1a2097b36433c3b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-f9fb628543730c5e2b702a384068f677.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-b9ff23ebed1c8db5b1a2097b36433c3b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-0b92fcaae3a6662f19b5be898506b596.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-c66ab2cbb684820dae8e5e8ed8214e3e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-0b92fcaae3a6662f19b5be898506b596.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -88,7 +88,7 @@ ul.task-list li input[type="checkbox"] {
 <meta property="og:image" content="https://youthmappers-ufv.github.io/atlas-rio-paranaiba/_gerado/figuras/sistema-viario-municipio.png">
 <meta property="og:site_name" content="Atlas Colaborativo de Rio Paranaíba">
 <meta property="og:image:alt" content="Mapa: Sistema viário: município">
-<meta property="og:image:height" content="1301">
+<meta property="og:image:height" content="1364">
 <meta property="og:image:width" content="1400">
 </head>
 
@@ -319,7 +319,7 @@ ul.task-list li input[type="checkbox"] {
      partes de _gerado/sistema-viario/: mapa-municipio, mapa-sede, legenda, indicadores, lacunas, fonte.
      Guia: docs/pranchas.md do atlas-motor. -->
 <p>Rodovias, estradas e ruas do município registradas no OpenStreetMap, cortadas no limite municipal. Os indicadores mostram a extensão da rede e quanto dela já tem o tipo de pavimento informado, dado essencial para planejar manutenção e transporte escolar.</p>
-<div class="atlas-mapa" data-tema="../_gerado/downloads/sistema-viario.geojson" data-limite="../_gerado/downloads/limite.geojson" data-cor="#303030" data-forma="linhas" data-titulo="Sistema viário" role="region" aria-label="Mapa interativo: Sistema viário"></div>
+<div class="atlas-mapa" data-tema="../_gerado/downloads/sistema-viario.geojson" data-limite="../_gerado/downloads/limite.geojson" data-cor="#303030" data-forma="linhas" data-titulo="Sistema viário" data-classes="[[&quot;Rodovia&quot;, &quot;#B71C1C&quot;, [&quot;highway=(motorway|trunk|primary)(_link)?&quot;]], [&quot;Via de ligação&quot;, &quot;#E65100&quot;, [&quot;highway=(secondary|tertiary)(_link)?&quot;]], [&quot;Rua&quot;, &quot;#424242&quot;, [&quot;highway=residential|living_street|pedestrian&quot;]], [&quot;Estrada vicinal&quot;, &quot;#8D6E63&quot;, [&quot;highway=unclassified(_link)?&quot;]], [&quot;Estrada de terra ou carreador&quot;, &quot;#C49A6C&quot;, [&quot;highway=track&quot;]], [&quot;Acesso e serviço&quot;, &quot;#90A4AE&quot;, [&quot;highway=service&quot;]]]" role="region" aria-label="Mapa interativo: Sistema viário"></div>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../_gerado/figuras/sistema-viario-municipio.png" class="img-fluid figure-img" style="width:100.0%" alt="Mapa: Sistema viário: município"></p>
@@ -342,23 +342,112 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">Objetos no OpenStreetMap</td>
-<td style="text-align: right;">4785</td>
+<td style="text-align: right;">4797</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Com nome</td>
-<td style="text-align: right;">502 (10,5%)</td>
+<td style="text-align: right;">503 (10,5%)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Comprimento de vias (dentro do município)</td>
-<td style="text-align: right;">3.018,4 km</td>
+<td style="text-align: right;">3.020,6 km</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Com tipo de pavimento informado</td>
-<td style="text-align: right;">1.445,8 km (47,9%)</td>
+<td style="text-align: right;">1.446,0 km (47,9%)</td>
 </tr>
 </tbody>
 </table>
-<p><em>Fonte: OpenStreetMap, dados de 12/11/2026 (© colaboradores do OpenStreetMap (ODbL)).</em></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Classe</th>
+<th style="text-align: right;">Objetos</th>
+<th style="text-align: right;">Extensão (km)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Rodovia</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">49,7</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Via de ligação</td>
+<td style="text-align: right;">156</td>
+<td style="text-align: right;">158,0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Rua</td>
+<td style="text-align: right;">536</td>
+<td style="text-align: right;">98,3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Estrada vicinal</td>
+<td style="text-align: right;">661</td>
+<td style="text-align: right;">783,5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Estrada de terra ou carreador</td>
+<td style="text-align: right;">2.953</td>
+<td style="text-align: right;">1.804,7</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Acesso e serviço</td>
+<td style="text-align: right;">445</td>
+<td style="text-align: right;">126,4</td>
+</tr>
+</tbody>
+</table>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../_gerado/figuras/sistema-viario-municipio-pavimento.png" class="img-fluid figure-img" style="width:100.0%" alt="Mapa: Sistema viário, pavimento: município"></p>
+<figcaption>Sistema viário, pavimento: município</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../_gerado/figuras/sistema-viario-sede-pavimento.png" class="img-fluid figure-img" style="width:100.0%" alt="Mapa: Sistema viário, pavimento: sede do município"></p>
+<figcaption>Sistema viário, pavimento: sede do município</figcaption>
+</figure>
+</div>
+<p><strong>Pavimento</strong></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Classe</th>
+<th style="text-align: right;">Objetos</th>
+<th style="text-align: right;">Extensão (km)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Pavimentada</td>
+<td style="text-align: right;">612</td>
+<td style="text-align: right;">218,1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sem pavimento</td>
+<td style="text-align: right;">1.562</td>
+<td style="text-align: right;">1.224,6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Pavimento não informado</td>
+<td style="text-align: right;">2.612</td>
+<td style="text-align: right;">1.574,6</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Outros</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">3,3</td>
+</tr>
+</tbody>
+</table>
+<p><strong>O que falta mapear</strong></p>
+<ul>
+<li><strong>Tipo de pavimento:</strong> falta em 1.574,6 km de vias (52,1%).</li>
+</ul>
+<p><em>Fonte: OpenStreetMap, dados de 02/12/2026 (© colaboradores do OpenStreetMap (ODbL)).</em></p>
 
 
 
@@ -458,10 +547,15 @@ ul.task-list li input[type="checkbox"] {
 
   // ---------------------------------------------------------------- Classes de cor (temas.toml: [[tema.classe]])
   // classes: [[rótulo, cor, ["chave=valor|valor", ...]], ...]; vale a primeira cuja regra casa.
+  // "!chave" casa quando a etiqueta falta (a mesma regra de comum.py, casa_regras).
   function classeDe(classes, tags) {
     for (var i = 0; i < (classes || []).length; i++) {
       var regras = classes[i][2];
       for (var j = 0; j < regras.length; j++) {
+        if (regras[j].charAt(0) === "!") {
+          if (!(regras[j].slice(1) in tags)) return classes[i];
+          continue;
+        }
         var p = regras[j].indexOf("="), chave = p < 0 ? regras[j] : regras[j].slice(0, p);
         if (!(chave in tags)) continue;
         if (p < 0 || new RegExp("^(?:" + regras[j].slice(p + 1) + ")$").test(tags[chave])) return classes[i];
@@ -477,9 +571,11 @@ ul.task-list li input[type="checkbox"] {
     return s;
   }
 
-  function listaDeClasses(classes, cor) {
-    var ul = el("div", "atlas-classes");
-    classes.concat([["Outros usos", cor]]).forEach(function (c) {
+  // Legenda só com as classes que aparecem em g; o que não casa com nenhuma fica na cor do tema.
+  function listaDeClasses(g, cfg) {
+    var ul = el("div", "atlas-classes"), usadas = {};
+    g.features.forEach(function (f) { var c = classeDe(cfg.classes, f.properties.tags || {}); usadas[c ? c[0] : "Outros"] = true; });
+    cfg.classes.concat([["Outros", cfg.cor]]).filter(function (c) { return usadas[c[0]]; }).forEach(function (c) {
       var li = el("div");
       li.appendChild(amostra(c[1]));
       li.appendChild(document.createTextNode(c[0]));
@@ -495,15 +591,16 @@ ul.task-list li input[type="checkbox"] {
     return L.geoJSON(g, {
       style: function (f) {
         if (f.geometry.type === "Point") return {};            // o ponto já vem pronto de pointToLayer
-        var t = f.properties.tags || {}, agua = t.waterway || t.natural === "water" || t.natural === "wetland";
-        var area = f.geometry.type.indexOf("Polygon") >= 0, classe = area && !agua ? classeDe(cfg.classes, t) : null;
+        var t = f.properties.tags || {}, classe = classeDe(cfg.classes, t);      // a classe vale mais que a cor da água
+        var agua = !classe && (t.waterway || t.natural === "water" || t.natural === "wetland");
+        var area = f.geometry.type.indexOf("Polygon") >= 0;
         return {color: agua ? AGUA : classe ? classe[1] : cfg.cor, weight: cfg.forma === "pontos" ? 1 : 2,
                 fillOpacity: classe ? 0.6 : 0.35, pane: area ? pane.areas || "overlayPane" : pane.linhas || "overlayPane"};
       },
       pointToLayer: function (f, ll) {
-        var comNome = (f.properties.tags || {}).name;
-        return L.circleMarker(ll, {radius: 6, color: comNome ? "#fff" : cfg.cor, weight: comNome ? 1 : 2,
-                                   fillColor: comNome ? cfg.cor : "#fff", fillOpacity: 1, pane: pane.pontos || "markerPane"});
+        var t = f.properties.tags || {}, comNome = t.name, classe = classeDe(cfg.classes, t), cor = classe ? classe[1] : cfg.cor;
+        return L.circleMarker(ll, {radius: g.features.length > 300 ? 4 : 6, color: comNome ? "#fff" : cor, weight: comNome ? 1 : 2,
+                                   fillColor: comNome ? cor : "#fff", fillOpacity: 1, pane: pane.pontos || "markerPane"});
       },
       onEachFeature: function (f, camada) { camada.bindPopup(function () { return fichaOsm(f, cfg); }); }
     });
@@ -595,7 +692,7 @@ ul.task-list li input[type="checkbox"] {
         var legenda = L.control({position: "bottomleft"});
         legenda.onAdd = function () {
           var div = el("div", "atlas-painel atlas-legenda");
-          div.appendChild(listaDeClasses(cfg.classes, cfg.cor));
+          div.appendChild(listaDeClasses(g, cfg));
           return div;
         };
         legenda.addTo(mapa);
@@ -684,11 +781,18 @@ ul.task-list li input[type="checkbox"] {
           var cfg = {cor: t.cor, forma: t.forma, titulo: t.titulo, classes: t.classes || [], prancha: t.prancha, pane: pane};
           var bloco = el("div", "atlas-tema");
           lista.appendChild(bloco);
-          var classes = cfg.classes.length ? listaDeClasses(cfg.classes, cfg.cor) : null;
+          var classes = null;                        // a legenda das classes nasce com os dados
           var marcar = linha(bloco, "", t.numero + ". " + t.titulo, t.cor, t.tamanho ? " (" + t.tamanho + ")" : "",
-                             function () { return ler(t.arquivo).then(function (g) { return camadaDoTema(g, cfg); }); },
+                             function () {
+                               return ler(t.arquivo).then(function (g) {
+                                 if (cfg.classes.length) {
+                                   classes = listaDeClasses(g, cfg);
+                                   bloco.insertBefore(classes, bloco.children[1] || null);
+                                 }
+                                 return camadaDoTema(g, cfg);
+                               });
+                             },
                              function (ligada) { if (classes) classes.classList.toggle("atlas-fechado", !ligada); });
-          if (classes) { classes.classList.add("atlas-fechado"); bloco.appendChild(classes); }
           if (t.comparacao) {
             linha(bloco, "atlas-sub", t.comparacao.rotulo, FALTA, "", function () {
               return ler(t.comparacao.arquivo).then(function (g) {
