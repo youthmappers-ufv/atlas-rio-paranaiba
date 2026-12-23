@@ -1,0 +1,14 @@
+nome = "Censo SUAS 2025"
+orgao = "MDS"
+url = "https://redesuas.mds.gov.br/vigilancia/censo-suas"
+data_acesso = 2026-12-23
+licenca = "Livre utilização: dados abertos do Poder Executivo federal (Decreto nº 8.777/2016, art. 4º); a página do Censo SUAS não declara uma licença específica"
+arquivo = "unidades.csv"
+observacao = "CRAS, CREAS, centros de convivência e unidades de acolhimento para pessoas idosas, extraídos por baixar_bases.py. As unidades de acolhimento de outros públicos ficam de fora, existam ou não no município: a localização delas não deve ser divulgada. Saem telefone, e-mail e dados de trabalhadores."
+filtro_osm = ["amenity=social_facility|nursing_home", "social_facility"]
+
+[colunas]
+id = "codigo_suas"
+nome = "unidade"
+lat = "latitude"
+lon = "longitude"

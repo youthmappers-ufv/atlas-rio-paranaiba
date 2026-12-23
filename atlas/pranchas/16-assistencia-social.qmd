@@ -6,6 +6,6 @@
      as partes, seções, outro tamanho de mapa, imagens próprias), troque o include único por
      partes de _gerado/assistencia-social/: mapa-municipio, mapa-sede, legenda, indicadores, lacunas, fonte.
      Guia: docs/pranchas.md do atlas-motor. -->
-Equipamentos da assistência social, como CRAS e CREAS, abrigos, centros comunitários e entidades. A comparação com o cadastro oficial entra quando a base for carregada.
+Equipamentos da assistência social, como CRAS e CREAS, abrigos, centros comunitários e entidades. A comparação usa o Censo SUAS, levantamento anual do Ministério do Desenvolvimento e Assistência Social: CRAS, CREAS, centros de convivência e unidades de acolhimento para pessoas idosas. Unidades que acolhem outros públicos, como crianças e adolescentes ou mulheres em situação de violência, não são listadas, porque a localização delas não deve ser divulgada.
 
 {{< include ../_gerado/assistencia-social.md >}}
