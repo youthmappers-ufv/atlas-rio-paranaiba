@@ -1,99 +1,99 @@
 {
- "base_osm": "2026-12-02T05:57:19Z",
- "gerado_em": "2026-12-02T06:05:19Z",
+ "base_osm": "2026-12-23T20:44:59Z",
+ "gerado_em": "2026-12-23T20:49:39Z",
  "municipio": "Rio Paranaíba",
  "relacao": 314621,
- "servidor": "https://overpass.openstreetmap.fr/api/interpreter",
+ "servidor": "https://overpass-api.de/api/interpreter",
  "temas": {
   "agroindustria": {
-   "base_osm": "2026-12-02T06:04:21Z",
+   "base_osm": "2026-12-23T20:48:01Z",
    "consulta_sha256": "d75f15a98e9dc424",
    "feicoes": 52
   },
   "area-rural": {
-   "base_osm": "2026-12-02T06:00:21Z",
-   "consulta_sha256": "f428eb23f1ac3744",
-   "feicoes": 3619
+   "base_osm": "2026-12-23T20:46:00Z",
+   "consulta_sha256": "b0cb897a92761a99",
+   "feicoes": 33
   },
   "assistencia-social": {
-   "base_osm": "2026-12-02T06:03:17Z",
+   "base_osm": "2026-12-23T20:47:00Z",
    "consulta_sha256": "17953b1efd5be275",
    "feicoes": 2
   },
   "bairros-distritos": {
-   "base_osm": "2026-12-02T06:02:20Z",
+   "base_osm": "2026-12-23T20:47:00Z",
    "consulta_sha256": "20030678bb2fd57b",
-   "feicoes": 51
+   "feicoes": 52
   },
   "comercio-servicos": {
-   "base_osm": "2026-12-02T06:02:20Z",
+   "base_osm": "2026-12-23T20:47:00Z",
    "consulta_sha256": "5d76eec96bfb0a7b",
    "feicoes": 38
   },
   "cultura-turismo": {
-   "base_osm": "2026-12-02T06:01:16Z",
+   "base_osm": "2026-12-23T20:46:00Z",
    "consulta_sha256": "15af4b4c39582531",
    "feicoes": 85
   },
   "edificacoes": {
-   "base_osm": "2026-12-02T06:01:16Z",
+   "base_osm": "2026-12-23T20:47:00Z",
    "consulta_sha256": "71bc23c3b5f27497",
-   "feicoes": 5966
+   "feicoes": 5968
   },
   "educacao": {
-   "base_osm": "2026-12-02T05:59:21Z",
+   "base_osm": "2026-12-23T20:46:00Z",
    "consulta_sha256": "5c7f5f690ae0e3c3",
    "feicoes": 9
   },
   "equipamentos": {
-   "base_osm": "2026-12-02T05:59:21Z",
+   "base_osm": "2026-12-23T20:46:00Z",
    "consulta_sha256": "b07e8f5be20fad6e",
    "feicoes": 53
   },
   "hidrografia": {
-   "base_osm": "2026-12-02T06:01:16Z",
-   "consulta_sha256": "27a76a9e59c90d8b",
-   "feicoes": 301
+   "base_osm": "2026-12-23T20:46:00Z",
+   "consulta_sha256": "a325b2cec912db22",
+   "feicoes": 314
   },
   "infraestrutura": {
-   "base_osm": "2026-12-02T06:03:17Z",
+   "base_osm": "2026-12-23T20:48:01Z",
    "consulta_sha256": "13790d797014d899",
    "feicoes": 313
   },
   "localizacao": {
-   "base_osm": "2026-12-02T05:57:19Z",
-   "consulta_sha256": "7317ec533aa64607",
+   "base_osm": "2026-12-23T20:44:59Z",
+   "consulta_sha256": "a454908f63912c15",
    "feicoes": 6
   },
   "logradouros": {
-   "base_osm": "2026-12-02T06:01:16Z",
+   "base_osm": "2026-12-23T20:46:00Z",
    "consulta_sha256": "7bd948ece8bfe7e1",
-   "feicoes": 1514
+   "feicoes": 1520
   },
   "meio-ambiente": {
-   "base_osm": "2026-12-02T05:59:21Z",
-   "consulta_sha256": "18b6201258d3d67d",
-   "feicoes": 519
+   "base_osm": "2026-12-23T20:46:00Z",
+   "consulta_sha256": "b9fecb568a5eadf8",
+   "feicoes": 219
   },
   "mobilidade": {
-   "base_osm": "2026-12-02T05:59:21Z",
-   "consulta_sha256": "11e024446913e039",
-   "feicoes": 36
+   "base_osm": "2026-12-23T20:46:00Z",
+   "consulta_sha256": "1e294c316aade58c",
+   "feicoes": 73
   },
   "saude": {
-   "base_osm": "2026-12-02T05:58:20Z",
+   "base_osm": "2026-12-23T20:46:00Z",
    "consulta_sha256": "424b88217605059e",
    "feicoes": 9
   },
   "sistema-viario": {
-   "base_osm": "2026-12-02T05:58:20Z",
+   "base_osm": "2026-12-23T20:46:00Z",
    "consulta_sha256": "859a3115ab08eb2b",
-   "feicoes": 4797
+   "feicoes": 4806
   },
   "uso-do-solo": {
-   "base_osm": "2026-12-02T06:01:16Z",
+   "base_osm": "2026-12-23T20:47:00Z",
    "consulta_sha256": "6be9e711887aacdb",
-   "feicoes": 410
+   "feicoes": 407
   }
  }
 }
