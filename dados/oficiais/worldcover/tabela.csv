@@ -1,0 +1,9 @@
+classe,hectares,filtro_osm
+Campo e pastagem,50769.1,landuse=meadow;natural=grassland
+Lavoura,39822.6,landuse=farmland|greenhouse_horticulture|plant_nursery|vineyard
+"Árvores (nativas, plantadas ou pomares)",32855.1,natural=wood;landuse=forest|orchard
+Arbustos,10518.9,natural=scrub|heath
+Solo exposto ou vegetação esparsa,724.1,
+Área construída,580.9,landuse=residential|industrial|commercial|farmyard
+Água permanente,193.0,
+Área úmida herbácea,58.2,

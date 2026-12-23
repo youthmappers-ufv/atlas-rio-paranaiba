@@ -1,0 +1,12 @@
+nome = "Produção Agrícola Municipal 2025"
+orgao = "IBGE"
+url = "https://sidra.ibge.gov.br/tabela/5457"
+licenca = "Uso livre com citação da fonte (IBGE: https://www.ibge.gov.br/acesso-informacao/institucional/politica-de-dados-abertos.html)"
+tema = "uso-do-solo"
+titulo = "Área plantada ou destinada à colheita, por cultura (2025)"
+nota = "A mesma terra pode ter mais de uma safra no ano e contar em mais de uma cultura: a soma não é a área física de lavoura."
+observacao = "Tabela 5457 do SIDRA, baixada pela API do IBGE (baixar_bases.py)."
+data_acesso = 2026-12-23
+arquivo = "tabela.csv"
+papel = "contexto"
+tabela = [{coluna = "cultura", titulo = "Cultura"}, {coluna = "hectares", titulo = "Área (ha)", casas = 0}]

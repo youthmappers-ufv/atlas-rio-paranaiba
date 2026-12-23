@@ -1,7 +1,7 @@
 nome = "Cadastro Nacional de Endereços para Fins Estatísticos (Censo 2022)"
 orgao = "IBGE"
 url = "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/"
-data_acesso = 2026-11-12
+data_acesso = 2026-12-23
 licenca = "Uso livre com citação da fonte (IBGE: https://www.ibge.gov.br/acesso-informacao/institucional/politica-de-dados-abertos.html)"
 arquivo = "enderecos-por-setor.csv"
 comparacao = "contagem"

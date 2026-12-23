@@ -1,0 +1,15 @@
+nome = "Cadastro Nacional de Unidades de Conservação (CNUC, julho de 2026)"
+orgao = "MMA"
+url = "https://dados.mma.gov.br/dataset/unidadesdeconservacao"
+data_acesso = 2026-12-23
+licenca = "Creative Commons Atribuição"
+arquivo = "unidades.csv"
+comparacao = "nomes"
+geometrias = "unidades.geojson"
+assunto = "unidades-de-conservacao"
+filtro_osm = ["boundary=protected_area|national_park", "leisure=nature_reserve"]
+observacao = "0 unidades ativas com área no município, baixadas do serviço WFS do MMA (INDE) por baixar_bases.py. Contorno simplificado; área calculada dentro do limite do município."
+
+[colunas]
+nome = "unidade"
+km = "hectares"

@@ -1,0 +1,8 @@
+nome = "Censo Demográfico 2022 e Estimativas da População"
+orgao = "IBGE"
+url = "https://sidra.ibge.gov.br/tabela/4714"
+data_acesso = 2026-12-23
+licenca = "Uso livre com citação da fonte (IBGE: https://www.ibge.gov.br/acesso-informacao/institucional/politica-de-dados-abertos.html)"
+arquivo = "perfil.csv"
+papel = "perfil"
+observacao = "População para o perfil da prancha 1. A área e a densidade são calculadas pelo limite do OpenStreetMap."
