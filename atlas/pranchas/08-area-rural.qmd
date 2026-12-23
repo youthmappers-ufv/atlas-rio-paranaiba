@@ -6,6 +6,6 @@
      as partes, seções, outro tamanho de mapa, imagens próprias), troque o include único por
      partes de _gerado/area-rural/: mapa-municipio, mapa-sede, legenda, indicadores, lacunas, fonte.
      Guia: docs/pranchas.md do atlas-motor. -->
-Estradas vicinais, comunidades e propriedades rurais. A rede de estradas de terra é a base do escoamento da produção e do transporte escolar; os nomes das comunidades e fazendas, quase sempre ausentes, dependem do conhecimento de quem mora na área.
+Comunidades, localidades e propriedades rurais registradas no OpenStreetMap. Quase todas ainda faltam no mapa, e os nomes delas dependem do conhecimento de quem mora na área. As estradas de terra, base do escoamento da produção e do transporte escolar, estão na prancha do Sistema viário.
 
 {{< include ../_gerado/area-rural.md >}}

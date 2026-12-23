@@ -6,6 +6,6 @@
      as partes, seções, outro tamanho de mapa, imagens próprias), troque o include único por
      partes de _gerado/meio-ambiente/: mapa-municipio, mapa-sede, legenda, indicadores, lacunas, fonte.
      Guia: docs/pranchas.md do atlas-motor. -->
-Matas, áreas úmidas, corpos d'água e áreas protegidas registradas no OpenStreetMap. A área mapeada mostra o quanto da cobertura natural do município já foi desenhada; o que falta aparece como vazio no mapa.
+Matas, silvicultura, áreas úmidas e áreas protegidas registradas no OpenStreetMap. A área mapeada mostra o quanto da cobertura natural do município já foi desenhada; o que falta aparece como vazio no mapa. Rios, nascentes e represas estão na prancha de Hidrografia.
 
 {{< include ../_gerado/meio-ambiente.md >}}
