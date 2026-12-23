@@ -1,0 +1,15 @@
+nome = "Base Cartográfica Contínua do Brasil 1:250.000 (BC250, 2025)"
+orgao = "IBGE"
+url = "https://www.ibge.gov.br/geociencias/cartas-e-mapas/bases-cartograficas-continuas/15759-brasil.html"
+data_acesso = 2026-12-23
+licenca = "Uso livre com citação da fonte (IBGE: https://www.ibge.gov.br/acesso-informacao/institucional/politica-de-dados-abertos.html)"
+arquivo = "cursos-dagua.csv"
+comparacao = "nomes"
+geometrias = "cursos-dagua.geojson"
+filtro_osm = ["waterway"]
+assunto = "cursos-dagua"
+observacao = "Trechos de drenagem no município, baixados do serviço WFS do IBGE por baixar_bases.py: 232 trechos, 80 cursos d'água com nome. Escala 1:250.000: o traçado é generalizado."
+
+[colunas]
+nome = "curso_dagua"
+km = "km"

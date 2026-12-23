@@ -1,0 +1,13 @@
+nome = "ESA WorldCover 10 m 2021 (v200)"
+orgao = "ESA"
+url = "https://esa-worldcover.org"
+licenca = "CC BY 4.0"
+tema = "uso-do-solo"
+titulo = "Cobertura do solo por satélite (2021) e o que já está desenhado no OpenStreetMap"
+medida_osm = "ha"
+nota = "A classificação por satélite é automática e tem erros; as classes das duas fontes não são idênticas. Serve para ver a ordem de grandeza do que falta desenhar."
+observacao = "© ESA WorldCover project 2021, contém dados Copernicus Sentinel modificados (2021), processados pelo consórcio ESA WorldCover. Área por classe dentro do limite do município (baixar_bases.py)."
+data_acesso = 2026-12-23
+arquivo = "tabela.csv"
+papel = "contexto"
+tabela = [{coluna = "classe", titulo = "Classe"}, {coluna = "hectares", titulo = "Satélite (ha)", casas = 0}]
