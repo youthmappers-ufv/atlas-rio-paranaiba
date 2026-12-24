@@ -6,6 +6,8 @@
      as partes, seções, outro tamanho de mapa, imagens próprias), troque o include único por
      partes de _gerado/meio-ambiente/: mapa-municipio, mapa-sede, legenda, indicadores, lacunas, fonte.
      Guia: docs/pranchas.md do atlas-motor. -->
-Matas, silvicultura, áreas úmidas e áreas protegidas registradas no OpenStreetMap. A área mapeada mostra o quanto da cobertura natural do município já foi desenhada; o que falta aparece como vazio no mapa. Rios, nascentes e represas estão na prancha de Hidrografia.
+Matas e silvicultura registradas no OpenStreetMap. A maior parte da mata desenhada fica a até 10 km da sede; a maior área de silvicultura está no norte do município, perto de Chave Olhos d'Água.
+
+Vazio no mapa não quer dizer falta de vegetação. No oeste do município há pouca mata desenhada, e a comparação com imagens de satélite, na prancha de Uso do solo e agricultura, mostra que a maior parte das áreas com árvores ainda não está no mapa. Áreas úmidas também não foram registradas. Rios, nascentes e represas estão na prancha de Hidrografia.
 
 {{< include ../_gerado/meio-ambiente.md >}}
