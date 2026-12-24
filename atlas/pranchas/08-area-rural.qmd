@@ -6,6 +6,8 @@
      as partes, seções, outro tamanho de mapa, imagens próprias), troque o include único por
      partes de _gerado/area-rural/: mapa-municipio, mapa-sede, legenda, indicadores, lacunas, fonte.
      Guia: docs/pranchas.md do atlas-motor. -->
-Comunidades, localidades e propriedades rurais registradas no OpenStreetMap. Quase todas ainda faltam no mapa, e os nomes delas dependem do conhecimento de quem mora na área. As estradas de terra, base do escoamento da produção e do transporte escolar, estão na prancha do Sistema viário.
+Fazendas, sítios, comunidades e localidades rurais registrados no OpenStreetMap. As poucas sedes de fazenda já mapeadas ficam, na maioria, a até 10 km da cidade, e quase nenhuma tem nome. A comparação com os estabelecimentos agropecuários do Censo 2022 mostra que quase todas ainda faltam no mapa.
+
+Desenhar as sedes é possível a partir de imagens de satélite; os nomes e as comunidades que faltam dependem de quem mora na área. O distrito de Abaeté dos Mendes está na prancha de Bairros, distritos e povoados, e as estradas de terra, na do Sistema viário.
 
 {{< include ../_gerado/area-rural.md >}}
